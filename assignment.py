@@ -1,0 +1,18 @@
+import tkinter as tk
+def submit():
+    print("Name:", name.get())
+    print("Age:", age.get())
+    print("Course:", course.get())
+root = tk.Tk()
+root.title("Student Registration Form")
+tk.Label(root, text="Name").grid(row=0, column=0)
+name = tk.Entry(root)
+name.grid(row=0, column=1)
+tk.Label(root, text="Age").grid(row=1, column=0)
+age = tk.Entry(root)
+age.grid(row=1, column=1)
+tk.Label(root, text="Course").grid(row=2, column=0)
+course = tk.Entry(root)
+course.grid(row=2, column=1)
+tk.Button(root, text="Submit", command=submit).grid(row=3, column=1)
+root.mainloop()
